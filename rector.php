@@ -21,6 +21,7 @@ return RectorConfig::configure()
     ->withImportNames()
     ->withPhpSets()
     ->withSets([
+        PHPUnitSetList::COMPOSER_BASED,
         PHPUnitSetList::PHPUNIT_CODE_QUALITY,
         PHPUnitSetList::ANNOTATIONS_TO_ATTRIBUTES,
     ])
